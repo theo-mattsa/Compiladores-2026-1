@@ -1,5 +1,5 @@
 # Diretorio base do ANTLR
-export ANTLR_HOME="/home/tmfsa/labs/tools"
+export ANTLR_HOME="/home/theo/labs/tools"
 
 # Nome do jar
 export ANTLR_JAR="antlr-4.13.2-complete.jar"
