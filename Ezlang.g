@@ -9,7 +9,8 @@ WS: [ \t\n] -> skip;
 BEGIN: 'begin';
 BOOL: 'bool';
 ELSE: 'else';
-END: 'false';
+FALSE: 'false';
+END: 'end';
 IF: 'if';
 INT: 'int';
 PROGRAM: 'program';
@@ -36,8 +37,8 @@ SEMICOLON: ';';
 
 // Constantes numéricas e string
 INT_VAL: DIGIT+;
-FLOAT_VAL: DIGIT+ '.' DIGIT+;
-STRING_VALUE: '"' ~["]* '"';
+REAL_VAL: DIGIT+ '.' DIGIT+;
+STR_VAL: '"' ~["]* '"';
 
 // ID da variavel
 ID: [a-zA-Z]+;
