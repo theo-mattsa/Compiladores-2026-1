@@ -4,7 +4,7 @@ JAVAC=javac
 # Comando da JVM
 JAVA=java
 
-ROOT = /home/theo/labs
+ROOT = /home/tmfsa/labs
 
 # Caminho para o JAR do ANTLR em labs/tools
 ANTLR_PATH=$(ROOT)/tools/antlr-4.13.2-complete.jar
@@ -19,7 +19,7 @@ ANTLR4=$(JAVA) -jar $(ANTLR_PATH)
 GRUN=$(JAVA) $(CLASS_PATH_OPTION) org.antlr.v4.gui.TestRig
 
 # Nome da gramática
-GRAMMAR_NAME=Exemplo01
+GRAMMAR_NAME=Runner
 
 # Diretório para aonde vão os arquivos gerados
 GEN_PATH=lexer
