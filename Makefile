@@ -19,7 +19,7 @@ ANTLR4=$(JAVA) -jar $(ANTLR_PATH)
 GRUN=$(JAVA) $(CLASS_PATH_OPTION) org.antlr.v4.gui.TestRig
 
 # Nome da gramática
-GRAMMAR_NAME=Runner
+GRAMMAR_NAME=Ezlang
 
 # Diretório para aonde vão os arquivos gerados
 GEN_PATH=lexer
