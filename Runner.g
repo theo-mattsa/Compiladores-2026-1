@@ -1,8 +1,17 @@
-lexer grammar Runner;
+grammar Runner;
 
-fragment DIGIT: [0-9];
-fragment LETTER: [A-Z];
+begin: expr;
 
+expr: 
+    INT_VAL op INT_VAL SEMI
+    | INT_VAL SEMI;
+
+op:
+    EQ | LT | GT;
+
+INT_VAL: [0-9]+;
+LT: '<';
+GT: '>';
+EQ: '=';
+SEMI: ';';
 WS: [ \t\n]+ -> skip;
-
-PLACA: LETTER LETTER LETTER '-' DIGIT DIGIT DIGIT DIGIT;

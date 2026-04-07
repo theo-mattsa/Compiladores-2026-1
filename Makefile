@@ -23,7 +23,7 @@ GRAMMAR_NAME=Runner
 GRAMMAR_FILE=Runner.g
 
 # Diretório para aonde vão os arquivos gerados
-GEN_PATH=lexer
+GEN_PATH=parser
 
 # URL de download do JAR do ANTLR
 ANTLR_URL=https://www.antlr.org/download/antlr-4.13.2-complete.jar
@@ -44,7 +44,7 @@ all: setup antlr javac
 # Executa o ANTLR para compilar a gramática
 antlr: $(GRAMMAR_FILE)
 	@mkdir -p $(GEN_PATH)
-	$(ANTLR4) -o $(GEN_PATH) $(GRAMMAR_FILE)
+	$(ANTLR4) -no-listener -o $(GEN_PATH) $(GRAMMAR_FILE)
 
 # Executa o javac para compilar os arquivos gerados
 javac:
@@ -52,7 +52,7 @@ javac:
 
 
 run:
-	cd $(GEN_PATH) && $(GRUN) $(GRAMMAR_NAME) tokens -tokens $(FILE)
+	cd $(GEN_PATH) && $(GRUN) $(GRAMMAR_NAME) begin $(FILE) -gui
 
 # Remove os arquivos gerados pelo ANTLR
 clean:
