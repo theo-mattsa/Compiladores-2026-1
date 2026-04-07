@@ -1,7 +1,9 @@
-lexer grammar Ezlang;
+lexer grammar Ezlang; 
 fragment DIGIT: [0-9];
 
+
 WS: [ \t\n] -> skip;
+
 
 // Palavras reservadas
 BEGIN: 'begin';
@@ -13,7 +15,6 @@ IF: 'if';
 INT: 'int';
 PROGRAM: 'program';
 READ: 'read';
-REAL: 'real';
 REPEAT: 'repeat';
 STRING: 'string';
 THEN: 'then';
@@ -26,10 +27,10 @@ WRITE: 'write';
 ASSIGN: ':=';
 EQUAL: '=';
 LESS: '<';
-PLUS: '+';
-MINUS: '-';
-TIMES: '*';
-OVER: '/';
+PLUS : '+' ;
+MINUS : '-' ;
+TIMES : '*' ;
+OVER : '/' ;
 OPEN_P: '(';
 CLOSE_P: ')';
 SEMICOLON: ';';
@@ -44,6 +45,3 @@ ID: [a-zA-Z]+;
 
 // Comentario (skipped)
 COMMENT: '{' ~[}]* '}' -> skip;
-
-// Qualquer coisa que nao sejam os tokens acima
-UNKNOWN: .;
